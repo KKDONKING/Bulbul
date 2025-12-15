@@ -254,6 +254,7 @@ dependencies = [
  "soundcloud",
  "sqlx",
  "tokio 1.48.0",
+ "url",
 ]
 
 [[package]]
