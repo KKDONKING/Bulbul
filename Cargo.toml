@@ -1,0 +1,35 @@
+[package]
+name = "bulbul"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Discord API library
+serenity = { version = "0.12.4", features = ["client", "gateway", "rustls_backend", "model"] }
+
+# Voice/music playback
+songbird = "0.5.0"
+
+# Async runtime (required by serenity/songbird)
+tokio = { version = "1.48.0", features = ["macros", "rt-multi-thread"] }
+
+# for Youtube streaming
+rustube = "0.6"
+
+# for SoundCloud streaming
+soundcloud = "0.4"
+
+# Command-line parsing (optional, for utilities)
+clap = { version = "4.5.53", features = ["derive"] }
+
+# Database (optional, if you want persistence)
+sqlx = { version = "0.8.6", features = ["sqlite", "runtime-tokio-rustls"] }
+
+# HTTP requests (for APIs like weather, memes, etc.)
+reqwest = { version = "0.12.25", features = ["json"] }
+
+# JSON parsing
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1"
+
+dotenvy = "0.15"
